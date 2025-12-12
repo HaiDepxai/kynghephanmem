@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lớp Học</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+        .sidebar {
+            width: 250px;
+            background: #87CEFA;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        .sidebar .profile {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .sidebar .profile img {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: white;
+        }
+        .sidebar .menu a {
+            display: block;
+            padding: 10px;
+            background: white;
+            margin: 10px 0;
+            text-decoration: none;
+            color: black;
+            text-align: center;
+            border-radius: 5px;
+        }
+        .content {
+            flex: 1;
+            background: #E0F2F7;
+            padding: 20px;
+        }
+        .top-menu {
+            display: flex;
+            background: #B0E0E6;
+            padding: 10px;
+        }
+        .top-menu a {
+            margin-right: 20px;
+            text-decoration: none;
+            color: black;
+        }
+        .post {
+            background: white;
+            padding: 20px;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+        .pdf-preview {
+            text-align: center;
+            margin-top: 10px;
+        }
+        .pdf-preview img {
+            width: 100px;
+        }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <div class="profile">
+            <img src="profile-icon.png" alt="Profile">
+            <p>Sudipta Kumar</p>
+        </div>
+        <div class="menu">
+            <a href="#">Trang Chủ</a>
+            <a href="#">My Profile</a>
+            <a href="#">Đăng Xuất</a>
+        </div>
+    </div>
+    <div class="content">
+        <div class="top-menu">
+            <a href="#">Bảng tin</a>
+            <a href="#">Bài tập</a>
+            <a href="#">Mọi người</a>
+            <a href="#">Nhóm</a>
+            <a href="#">Giao tiếp</a>
+        </div>
+        <div class="post">
+            <h3>Trần Văn Giới</h3>
+            <p>Đã đăng lúc 19:30 ngày 11/1/2024</p>
+            <p><strong>Nội dung:</strong> ảnh and file</p>
+            <div class="pdf-preview">
+                <img src="pdf-icon.png" alt="PDF File">
+            </div>
+        </div>
+    </div>
+</body>
+</html>
